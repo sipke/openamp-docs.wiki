@@ -1,8 +1,10 @@
-# Go to readthedocs signup
+# Signup
+
+Go to readthedocs signup
 
 https://about.readthedocs.com/
 
-## and click on Sign up
+and click on Sign up
 
 ![00-ReadTheDocs-SignUp-Start](https://github.com/user-attachments/assets/c648e1da-6ce0-4860-b0ed-2e5714e59508)
 
@@ -13,6 +15,10 @@ You can fill in email and password, but also just use Github or other account si
 ## On signing up via github, give access to organisation OpenAMP.
 
 ![01-ReadTheDocs-SignUp-with-Github](https://github.com/user-attachments/assets/ec243a61-ea96-48b4-94cd-273bfe58d7d7)
+
+## Import
+
+Click import a project
 
 ![02-ReadTheDocs-SignUp-with-Github](https://github.com/user-attachments/assets/8b64d48c-3e3b-4eb6-88a7-b4dd44cf5b25)
 
