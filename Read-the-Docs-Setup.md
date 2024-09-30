@@ -10,7 +10,7 @@ and click on Sign up
 
 ## Choose 'Read the docs Community' Signup.
 
-You can fill in email and password, but also just use Github or other account sign-on. _Note that if you fill in an email as the account but login with the Github account, it looks like you create an account for the email and authentication "via" github. This can be confusing later if you sign in 'directly' with your github user as the projects may not show up._
+You can fill in email and password, but also just use Github or other account sign-on. _Note that if you fill in an email as the account but login with the Github account, it looks like you create an account for the email and authentication "via" github. This can be confusing later if you sign in 'directly' with your github user (rather than email previously) as the projects may not show up._
 
 ## On signing up via github, give access to organisation OpenAMP.
 
